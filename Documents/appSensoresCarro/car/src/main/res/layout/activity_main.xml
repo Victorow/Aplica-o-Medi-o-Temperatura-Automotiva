@@ -2,11 +2,14 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:layout_alignParentBottom="false"
+    android:layout_centerInParent="true"
+    android:layout_centerHorizontal="true"
+    android:layout_centerVertical="true"
     android:background="#3C3C3C"
     android:orientation="vertical"
-    android:padding="24dp"
-    android:gravity="center_horizontal"
-    android:fitsSystemWindows="true">
+    android:outlineAmbientShadowColor="#B4A2A2"
+    android:outlineSpotShadowColor="#898282">
 
     <!-- Título -->
     <TextView
